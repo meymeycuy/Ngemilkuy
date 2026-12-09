@@ -36,7 +36,7 @@ const daftarProduk = [
   nama: "Sempol Bogem",
   kategori: "Sempol",
   deskripsi: "Sempol memiliki dua varian, isi sosis dan ayam suwir ukuran mantap, gurih dengan balutan telur.",
-  harga: 4000,
+  harga: 1000,
   gambar: "SempolBogemisi.jpg"
 }
 ]
