@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ngemilkuy - Risol </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Ngemilkuy</h1>
+      <p class="tagline">Risol & sempol maknyus ncuyy</p>
+    </div>
+    <button id="btn-keranjang">🛒 Keranjang (<span id="jumlah-item">0</span>)</button>
+  </header>
+
+  <section class="banner-latar">
+    <div class="banner-konten">
+      <div>
+        <h2>Ngemil Enak Gak Pakai Ribet</h2>
+        <p>Pilih varian risol coklat panir coklat, risol gurih lumer, favoritmu lalu pesan langsung via WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="katalog">
+      <h2>Menu Ngemilkuy</h2>
+
+      <div class="kontrol-katalog">
+        <input type="search" id="input-cari" placeholder="Cari risol atau sempol...">
+        <div id="filter-kategori" class="daftar-kategori">
+          <button type="button" class="btn-kategori aktif" data-kategori="Semua">Semua</button>
+          <button type="button" class="btn-kategori" data-kategori="Risol Manis">Risol Manis</button>
+          <button type="button" class="btn-kategori" data-kategori="Risol Gurih">Risol Gurih</button>
+          <button type="button" class="btn-kategori" data-kategori="Sempol">Sempol</button>
+        </div>
+      </div>
+
+      <div id="daftar-produk" class="grid-produk"></div>
+    </section>
+
+    <aside id="panel-keranjang" class="keranjang tersembunyi">
+      <h2>🛒 Keranjang Pesanan</h2>
+      <ul id="list-keranjang"></ul>
+      <p class="total">Total: <span id="total-harga">Rp 0</span></p>
+
+      <form id="form-pesan">
+        <h3>Data Pemesan</h3>
+        <input type="text" id="nama-pemesan" placeholder="Nama Lengkap" required>
+        <input type="tel" id="no-wa" placeholder="Nomor WhatsApp (cth: 0812...)" required>
+        <div class="blok-metode">
+  <label for="metode-pesanan">Metode Pesanan</label>
+  <select id="metode-pesanan">
+    <option value="Antar ke Alamat">Antar ke Alamat</option>
+    <option value="Ambil Sendiri">Ambil Sendiri (Pickup)</option>
+  </select>
+</div>
+
+        <textarea id="alamat" placeholder="Alamat Pengiriman / Patokan" rows="3" required></textarea>
+
+        <div class="blok-catatan">
+          <label for="catatan-pesanan">Catatan Khusus (Opsional)</label>
+          <div class="opsi-catatan">
+            <button type="button" class="btn-chip-catatan" data-catatan="Level Pedas 1">Pedas Lv. 1</button>
+            <button type="button" class="btn-chip-catatan" data-catatan="Level Pedas 3">Pedas Lv. 3</button>
+            <button type="button" class="btn-chip-catatan" data-catatan="Ekstra saus sambal">Ekstra Saus</button>
+            <button type="button" class="btn-chip-catatan" data-catatan="Ekstra mayo">Ekstra Mayo</button>
+          </div>
+          <textarea id="catatan-pesanan" placeholder="Contoh: Risol ayam suwir level pedas 3, sempol tambah saus cocolan..." rows="2"></textarea>
+        </div>
+
+        <button type="submit" class="btn-checkout">💬 Pesan via WhatsApp</button>
+      </form>
+    </aside>
+  </main>
+
+  <script src="produk.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
